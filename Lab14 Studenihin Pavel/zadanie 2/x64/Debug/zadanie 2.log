@@ -1,0 +1,3 @@
+﻿  z2.c
+C:\Users\user\source\repos\Lab14 Studenihin Pavel\zadanie 2\z2.c(33,15): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+  zadanie 2.vcxproj -> C:\Users\user\source\repos\Lab14 Studenihin Pavel\x64\Debug\zadanie 2.exe

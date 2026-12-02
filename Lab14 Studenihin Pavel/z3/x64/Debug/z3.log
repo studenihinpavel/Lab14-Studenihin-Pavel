@@ -1,0 +1,3 @@
+﻿  z3 + DZ.c
+C:\Users\user\source\repos\Lab14 Studenihin Pavel\z3\z3 + DZ.c(27,11): warning C4244: функция: преобразование "time_t" в "unsigned int", возможна потеря данных
+  z3.vcxproj -> C:\Users\user\source\repos\Lab14 Studenihin Pavel\x64\Debug\z3.exe
