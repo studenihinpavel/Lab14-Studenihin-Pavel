@@ -3,28 +3,28 @@
 #include <stdlib.h>
 #include<locale.h>
 #define N 100
-double* full_elements(double* ptr_array, int n); // çàïîëíåíèå ìàññèâà
-int put_elements(double* ptr_array, int n); // ïå÷àòàòü ýëåìàíòû ìàññèâà 
+double* full_elements(double* ptr_array, int n);
+int put_elements(double* ptr_array, int n); 
 double* calc_elements(double* ptr_array, int n);
 int main()
 {
     setlocale(LC_CTYPE, "RUS");
     double array[N];
     int size;
-    printf("Ââåäèòå ðàçìåð ìàññèâà > ");
+    printf("Ã‚Ã¢Ã¥Ã¤Ã¨Ã²Ã¥ Ã°Ã Ã§Ã¬Ã¥Ã° Ã¬Ã Ã±Ã±Ã¨Ã¢Ã  > ");
     scanf_s("%d", &size);
     printf("\n");
     if (size > N || size <= 0)
     {
-        printf("Îøèáêà, ðàçìåð îò 1 äî %d", N);
+        printf("ÃŽÃ¸Ã¨Ã¡ÃªÃ , Ã°Ã Ã§Ã¬Ã¥Ã° Ã®Ã² 1 Ã¤Ã® %d", N);
         return 1;
     }
     srand(time(NULL));
     full_elements(array, size);
-    printf("\nÈñõîäíûé ìàññèâ:\n");
+    printf("\nÃˆÃ±ÃµÃ®Ã¤Ã­Ã»Ã© Ã¬Ã Ã±Ã±Ã¨Ã¢:\n");
     put_elements(array, size);
     calc_elements(array, size);
-    printf("\nÌàññèâ ïîñëå îáðàáîòêè (óäâîåíèå):\n");
+    printf("\nÃŒÃ Ã±Ã±Ã¨Ã¢ Ã¯Ã®Ã±Ã«Ã¥ Ã®Ã¡Ã°Ã Ã¡Ã®Ã²ÃªÃ¨ (Ã³Ã¤Ã¢Ã®Ã¥Ã­Ã¨Ã¥):\n");
     put_elements(array, size);
     return 0;
 }
